@@ -166,9 +166,11 @@ h2::after {
 }
 
 .contact-info a {
-    color: #d97706;
+    color: #fcfcfc;
     text-decoration: none;
     font-weight: 600;
+    font-size: 1.2rem
+
 }
 
 .contact-info a:hover {
@@ -232,5 +234,47 @@ footer a {
     
     h2 {
         font-size: 2.2rem;
+    }
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;           /* alinea todo verticalmente al centro */
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;           /* clave para que imagen y texto queden alineados */
+    text-decoration: none;
+    color: inherit;
+}
+
+.logo-img {
+    height: 41px;                  /* ajusta este valor según tu logo: 40px, 50px, 60px... */
+    width: auto;
+    margin-right: 10px;            
+    display: block;               
+}
+
+.logo-text {
+    color: #d97706;
+    font-size: 1.9rem;
+    font-weight: 650;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;           /* esto es lo que evita que el menú baje */
+    flex-wrap: nowrap;
+}
+
+/* Opcional: si en móvil se ve mal */
+@media (max-width: 768px) {
+    .logo-img {
+        height: 42px;              /* logo más pequeño en celular */
+    }
+    .logo-text {
+        font-size: 1.6rem;
     }
 }
